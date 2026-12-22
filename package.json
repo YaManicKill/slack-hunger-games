@@ -19,6 +19,6 @@
   "homepage": "https://github.com/yamanickill/slack-hunger-games#readme",
   "dependencies": {
     "hugo-bin": "0.170.4",
-    "rimraf": "6.1.5"
+    "rimraf": "6.1.6"
   }
 }
